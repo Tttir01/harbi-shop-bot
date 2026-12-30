@@ -12,8 +12,7 @@ Imports Org.Json
 ''' هیچ قیمتی حدس زده نمی‌شود؛ اگر قیمت از پاسخ فروشگاه قابل استخراج نباشد، فقط لینک نمایش داده می‌شود.
 ''' </summary>
 Public Module PriceSearch
-    Private Const UserAgent As String =
-        "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36"
+    Private Const UserAgent As String = "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Mobile Safari/537.36"
 
     Public Function OnlineSection(productName As String) As String
         Dim lines As New List(Of String)()
