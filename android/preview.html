@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>پیش‌نمایش اپ اندروید — کافی‌نت و لوازم‌التحریر حربی</title>
+<style>
+  :root {
+    --brand: #0f6b4f;
+    --brand-dark: #0a4e3a;
+    --brand-light: #e4f1eb;
+    --accent: #e8930c;
+    --bg: #f4f6f4;
+    --card: #ffffff;
+    --text: #17251f;
+    --muted: #5b6b63;
+    --divider: #dde5e0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: #e9ece9;
+    font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 14px;
+  }
+  .phone {
+    width: 400px;
+    max-width: 100%;
+    height: 780px;
+    background: var(--bg);
+    border-radius: 34px;
+    box-shadow: 0 26px 60px rgba(15, 45, 32, 0.28);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 9px solid #0d1b16;
+  }
+  .screen { flex: 1; overflow-y: auto; }
+  .screen::-webkit-scrollbar { width: 5px; }
+  .screen::-webkit-scrollbar-thumb { background: #c7d3cc; border-radius: 4px; }
+
+  header {
+    background: linear-gradient(180deg, var(--brand), var(--brand-dark));
+    color: #fff;
+    padding: 22px 20px 18px;
+    border-radius: 0 0 22px 22px;
+  }
+  header h1 { margin: 0; font-size: 19px; font-weight: 700; }
+  header p { margin: 6px 0 0; font-size: 12.5px; color: #d8ede4; }
+
+  .body { padding: 16px; }
+  .grid { display: flex; gap: 10px; }
+  .grid + .grid { margin-top: 10px; }
+  .menu-btn {
+    flex: 1;
+    height: 58px;
+    background: var(--card);
+    border: 1px solid var(--divider);
+    border-radius: 14px;
+    font-family: inherit;
+    font-size: 13.5px;
+    color: var(--text);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .menu-btn:hover { background: var(--brand-light); border-color: var(--brand); }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--divider);
+    border-radius: 16px;
+    padding: 14px;
+    margin-top: 14px;
+  }
+  .card h2 { margin: 0; font-size: 14.5px; }
+  .search-row { display: flex; gap: 8px; margin-top: 10px; }
+  input[type="text"] {
+    flex: 1;
+    height: 52px;
+    border: 1px solid var(--divider);
+    border-radius: 12px;
+    background: var(--bg);
+    padding: 0 12px;
+    font-family: inherit;
+    font-size: 14.5px;
+    color: var(--text);
+    text-align: right;
+  }
+  input[type="text"]::placeholder { color: var(--muted); }
+  .search-btn {
+    width: 88px;
+    height: 52px;
+    border: none;
+    border-radius: 12px;
+    background: var(--brand);
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .search-btn:hover { background: var(--brand-dark); }
+  .status { margin: 10px 0 0; font-size: 11.5px; color: var(--muted); }
+  .excel-btn {
+    width: 100%;
+    height: 50px;
+    margin-top: 10px;
+    background: var(--card);
+    border: 1px solid var(--brand);
+    border-radius: 12px;
+    color: var(--brand);
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .excel-btn:hover { background: var(--brand-light); }
+
+  .output {
+    margin-top: 14px;
+    background: var(--card);
+    border: 1px solid var(--divider);
+    border-radius: 16px;
+    padding: 16px;
+    font-size: 13.5px;
+    line-height: 1.95;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .output a { color: #0b63b8; text-decoration: none; }
+  .output a:hover { text-decoration: underline; }
+  .footer {
+    text-align: center;
+    font-size: 11px;
+    color: var(--muted);
+    margin: 16px 0 10px;
+  }
+  .warn { color: #8a4b00; }
+  .hint {
+    max-width: 380px;
+    margin-right: 26px;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #33473c;
+  }
+  .hint h3 { margin: 0 0 8px; font-size: 15px; }
+  .hint ul { padding-right: 18px; margin: 0; }
+  .wrap { display: flex; gap: 30px; align-items: center; flex-wrap: wrap; justify-content: center; }
+  @media (max-width: 860px) { .hint { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="phone">
+    <div class="screen">
+      <header>
+        <h1>کافی‌نت و لوازم‌التحریر حربی</h1>
+        <p>قیمت و موجودی کالاها، خدمات کافی‌نت و لوازم‌التحریر</p>
+      </header>
+
+      <div class="body">
+        <div class="grid">
+          <button class="menu-btn" data-view="about">ℹ️ درباره ما</button>
+          <button class="menu-btn" data-view="services">💻 خدمات کافی‌نت</button>
+        </div>
+        <div class="grid">
+          <button class="menu-btn" data-view="stationery">✏️ لوازم‌التحریر</button>
+          <button class="menu-btn" data-view="contact">📞 تماس با ما</button>
+        </div>
+
+        <div class="card">
+          <h2>🔎 جست‌وجوی کالا</h2>
+          <div class="search-row">
+            <input id="q" type="text" placeholder="نام کالا یا کد آن" value="دفتر ۶۰ برگ" />
+            <button class="search-btn" id="search">جست‌وجو</button>
+          </div>
+          <p class="status" id="status">فهرست کالاها: sample-catalog.xlsx (۱۴ کالا)</p>
+          <button class="excel-btn">📄 بارگذاری فایل اکسل کالاها (.xlsx)</button>
+        </div>
+
+        <div class="output" id="out">سلام و خوش آمدید 🌷
+به برنامه کافی‌نت و لوازم‌التحریر حربی خوش آمدید.
+از گزینه‌های بالا یکی را انتخاب کنید یا نام کالا را جست‌وجو کنید.</div>
+
+        <div class="footer">نسخه اندروید ۱.۰ — کافی‌نت و لوازم‌التحریر حربی</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hint">
+    <h3>پیش‌نمایش رابط کاربری اپ اندروید</h3>
+    <ul>
+      <li>همین چیدمان در فایل <code>Resources/layout/Main.axml</code> با XML اندروید پیاده شده است.</li>
+      <li>دکمه‌های منو، جست‌وجو و بارگذاری اکسل در پیش‌نمایش فعال هستند.</li>
+      <li>پاسخ جست‌وجو نمونه است؛ در اپ واقعی از فایل اکسل شما خوانده می‌شود.</li>
+      <li>خروجی نهایی، فایل APK است که با Visual Basic.NET و Xamarin.Android ساخته می‌شود.</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  const out = document.getElementById('out');
+  const status = document.getElementById('status');
+
+  const about = '🌟 کافی‌نت و لوازم‌التحریر حربی\n\n💻 خدمات کافی‌نت: تایپ، پرینت، کپی، اسکن و خدمات اینترنتی.\n✏️ لوازم‌التحریر: انواع دفتر، خودکار، مداد و نوشت‌افزار دانش‌آموزی و اداری.\n\n❤️ رضایت شما، افتخار ماست.';
+  const services = '💻 خدمات کافی‌نت حربی\n\n• تایپ و آماده‌سازی فایل\n• پرینت و چاپ مدارک\n• کپی و اسکن\n• راهنمایی برای خدمات اینترنتی و ثبت‌نام‌های آنلاین\n\nبرای هماهنگی درباره خدمت موردنظر، با ما تماس بگیرید.';
+  const stationery = '✏️ لوازم‌التحریر حربی\n\nنام کالای موردنظر را در کادر جست‌وجو بنویسید تا در فهرست اکسل بارگذاری‌شده جست‌وجو شود.\nبرای بارگذاری فهرست کالاها، دکمه «بارگذاری فایل اکسل کالاها» را بزنید و فایل .xlsx را انتخاب کنید.\nقیمت یا موجودی خالی حدس زده نمی‌شود.\n\nتعداد کالاهای بارگذاری‌شده: ۱۴\nنام کالا را جست‌وجو کنید.';
+  const contact = '📞 تماس با کافی‌نت و لوازم‌التحریر حربی\n\nبرای ثبت سفارش، استعلام قیمت یا هماهنگی خدمات، با ما تماس بگیرید یا در فروشگاه حاضر شوید.\nساعت کاری: روزهای شنبه تا پنجشنبه.';
+
+  const product = '📦 دفتر ۶۰ برگ کلاسور\nکد کالا: 1001\nدسته: دفتر\nقیمت فروش ثبت‌شده: 38,000 تومان\nموجودی ثبت‌شده: 24 عدد\nقیمت خرید ثبت‌شده: 28,000 تومان';
+
+  const online = '\n\n🌐 بررسی قیمت آنلاین از فروشگاه‌های ایرانی:\n' +
+    '• دفتر ۶۰ برگ کلاسور — ترب\n  قیمت درج‌شده در نتیجه جست‌وجو: 42,000 تومان (نیازمند تأیید در صفحه فروشنده)\n  لینک: https://torob.com/search/?query=دفتر%2060%20برگ\n\n' +
+    'لینک‌های جست‌وجوی مستقیم (رایگان؛ قیمت تا زمان بررسی صفحه فروشنده تأیید نشده است):\n' +
+    '• ترب: https://torob.com/search/?query=دفتر%2060%20برگ\n' +
+    '• ایمالز: https://emalls.ir/Search.aspx?Search=دفتر%2060%20برگ\n' +
+    '• دیجی‌کالا: https://www.digikala.com/search/?q=دفتر%2060%20برگ\n\n' +
+    '⚠️ قیمت آنلاین ممکن است قدیمی یا مربوط به مدل متفاوت باشد. پیش از خرید صفحه فروشنده را بررسی کنید. قیمت و موجودی ثبت‌شده تغییر نمی‌کند و هیچ مقدار نامشخصی حدس زده نمی‌شود.';
+
+  const views = { about, services, stationery, contact };
+  document.querySelectorAll('.menu-btn').forEach(function (button) {
+    button.addEventListener('click', function () {
+      out.textContent = views[button.dataset.view];
+    });
+  });
+
+  document.getElementById('search').addEventListener('click', function () {
+    const query = document.getElementById('q').value.trim();
+    if (!query) {
+      out.textContent = 'نام کالا را در کادر جست‌وجو بنویسید.';
+      return;
+    }
+    out.textContent = product + '\n\nدر حال بررسی قیمت آنلاین ...';
+    setTimeout(function () { out.textContent = product + online; }, 700);
+  });
+
+  document.querySelector('.excel-btn').addEventListener('click', function () {
+    out.textContent = '✅ فایل «sample-catalog.xlsx» خوانده شد.\nتعداد کالاهای شناسایی‌شده: ۱۴\n\nحالا نام کالا را جست‌وجو کنید تا قیمت و موجودی ثبت‌شده در اکسل نمایش داده شود. مقادیر خالی حدس زده نمی‌شود.';
+    status.textContent = 'فهرست کالاها: sample-catalog.xlsx (۱۴ کالا)';
+  });
+</script>
+</body>
+</html>

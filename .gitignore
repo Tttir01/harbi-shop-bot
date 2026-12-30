@@ -1,0 +1,22 @@
+# پوشه‌های خروجی و ابزار
+bin/
+obj/
+.vs/
+packages/
+*.user
+*.suo
+Resources/Resource.designer.vb
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# پایتون
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# سیستم
+.DS_Store
+Thumbs.db

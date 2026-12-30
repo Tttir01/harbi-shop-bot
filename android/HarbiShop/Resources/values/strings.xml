@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_title">کافی‌نت و لوازم‌التحریر حربی</string>
+  <string name="app_subtitle">قیمت و موجودی کالاها، خدمات کافی‌نت و لوازم‌التحریر</string>
+  <string name="catalog_loaded">فهرست کالاها: %1$s (%2$d کالا)</string>
+  <string name="catalog_empty">فهرست کالاها بارگذاری نشده است</string>
+</resources>

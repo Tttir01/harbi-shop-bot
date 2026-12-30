@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl"
+    android:fillViewport="true"
+    android:background="@color/background">
+
+  <LinearLayout
+      android:orientation="vertical"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content">
+
+    <!-- سرصفحه -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/bg_header"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="26dp"
+        android:paddingBottom="22dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+      <TextView
+          android:id="@+id/txtTitle"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:text="@string/app_title"
+          android:textColor="@color/white"
+          android:textSize="21sp"
+          android:textStyle="bold"
+          android:gravity="right" />
+
+      <TextView
+          android:id="@+id/txtSubtitle"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="6dp"
+          android:text="@string/app_subtitle"
+          android:textColor="#D8EDE4"
+          android:textSize="13sp"
+          android:gravity="right" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+      <!-- منوی اصلی -->
+      <LinearLayout
+          android:orientation="horizontal"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_menu"
+            android:text="ℹ️ درباره ما"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/btnServices"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/btn_menu"
+            android:text="💻 خدمات کافی‌نت"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:stateListAnimator="@null" />
+      </LinearLayout>
+
+      <LinearLayout
+          android:orientation="horizontal"
+          android:layout_marginTop="10dp"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnStationery"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:layout_weight="1"
+            android:background="@drawable/btn_menu"
+            android:text="✏️ لوازم‌التحریر"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:stateListAnimator="@null" />
+
+        <Button
+            android:id="@+id/btnContact"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:layout_weight="1"
+            android:layout_marginStart="10dp"
+            android:background="@drawable/btn_menu"
+            android:text="📞 تماس با ما"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:stateListAnimator="@null" />
+      </LinearLayout>
+
+      <!-- جست‌وجوی کالا -->
+      <LinearLayout
+          android:orientation="vertical"
+          android:background="@drawable/bg_card"
+          android:padding="14dp"
+          android:layout_marginTop="14dp"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔎 جست‌وجوی کالا"
+            android:textColor="@color/text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:gravity="right" />
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+          <EditText
+              android:id="@+id/inputProduct"
+              android:layout_width="0dp"
+              android:layout_height="52dp"
+              android:layout_weight="1"
+              android:background="@drawable/bg_input"
+              android:hint="نام کالا یا کد آن"
+              android:textColorHint="@color/text_secondary"
+              android:textColor="@color/text_primary"
+              android:textSize="15sp"
+              android:inputType="text"
+              android:imeOptions="actionSearch"
+              android:paddingStart="12dp"
+              android:paddingEnd="12dp"
+              android:gravity="center_vertical|right" />
+
+          <Button
+              android:id="@+id/btnSearch"
+              android:layout_width="88dp"
+              android:layout_height="52dp"
+              android:layout_marginStart="8dp"
+              android:background="@drawable/btn_primary"
+              android:text="جست‌وجو"
+              android:textColor="@color/white"
+              android:textSize="14sp"
+              android:textAllCaps="false"
+              android:stateListAnimator="@null" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txtCatalogStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/catalog_empty"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:gravity="right" />
+
+        <Button
+            android:id="@+id/btnExcel"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/btn_secondary"
+            android:text="📄 بارگذاری فایل اکسل کالاها (.xlsx)"
+            android:textColor="@color/brand"
+            android:textSize="13sp"
+            android:textAllCaps="false"
+            android:stateListAnimator="@null" />
+      </LinearLayout>
+
+      <!-- خروجی -->
+      <TextView
+          android:id="@+id/txtOutput"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="14dp"
+          android:background="@drawable/bg_card"
+          android:padding="16dp"
+          android:text="سلام و خوش آمدید 🌷 به برنامه کافی‌نت و لوازم‌التحریر حربی خوش آمدید. یکی از گزینه‌های بالا را انتخاب کنید یا نام کالا را جست‌وجو کنید."
+          android:textColor="@color/text_primary"
+          android:textSize="14sp"
+          android:lineSpacingExtra="4dp"
+          android:textIsSelectable="true"
+          android:autoLink="web"
+          android:linksClickable="true"
+          android:gravity="right"
+          android:visibility="visible" />
+
+      <TextView
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="16dp"
+          android:layout_marginBottom="10dp"
+          android:text="نسخه اندروید ۱.۰ — کافی‌نت و لوازم‌التحریر حربی"
+          android:textColor="@color/text_secondary"
+          android:textSize="11sp"
+          android:gravity="center" />
+    </LinearLayout>
+  </LinearLayout>
+</ScrollView>
