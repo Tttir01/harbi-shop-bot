@@ -18,7 +18,7 @@ Public Module CatalogStore
     Public Sub Save(context As Android.Content.Context, products As List(Of Product), sourceName As String)
         Dim root As New JSONObject()
         root.Put("source", If(sourceName, String.Empty))
-        root.Put("saved_at", DateTime.Now.ToString("yyyy-MM-dd HH:mm"))
+        root.Put("saved_at", DateTime.Now.ToString("yyyy-MM-dd HH:mm", System.Globalization.CultureInfo.InvariantCulture))
 
         Dim items As New JSONArray()
         For Each product In products

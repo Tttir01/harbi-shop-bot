@@ -44,8 +44,8 @@ Public Module ProductSearch
             Return answer
         End If
 
-        answer.Product = matches(0)
-        answer.Text = Describe(answer.Product)
+        answer.MatchedProduct = matches(0)
+        answer.Text = Describe(answer.MatchedProduct)
         Return answer
     End Function
 

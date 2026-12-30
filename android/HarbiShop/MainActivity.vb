@@ -106,13 +106,13 @@ Public Class MainActivity
         End If
 
         Dim answer = ProductSearch.Find(catalog, query)
-        If answer.Product Is Nothing Then
+        If answer.MatchedProduct Is Nothing Then
             ShowContent(answer.Text)
             Return
         End If
 
         Dim baseText = answer.Text
-        Dim productName = answer.Product.Name
+        Dim productName = answer.MatchedProduct.Name
         ShowContent(baseText & vbCrLf & vbCrLf & Texts.SearchingOnline)
 
         Task.Run(New Action(Sub()

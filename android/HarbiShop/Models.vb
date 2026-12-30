@@ -16,7 +16,7 @@ End Class
 ''' <summary>نتیجه جست‌وجوی یک کالا در فهرست داخلی.</summary>
 Public Class SearchAnswer
     Public Property Text As String = String.Empty
-    Public Property Product As Product = Nothing
+    Public Property MatchedProduct As Product = Nothing
 End Class
 
 ''' <summary>یک نتیجه قیمت که از فروشگاه اینترنتی دریافت شده است.</summary>
